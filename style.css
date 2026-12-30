@@ -37,3 +37,13 @@ nav{
     justify-content: center;
     gap: 20px;
 }
+nav a{
+    background-color: black;
+    color: beige;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+nav a:hover{
+    color: rgb(216, 162, 162);
+}
